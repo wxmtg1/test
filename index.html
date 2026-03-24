@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Classroom UI</title>
+
+<!-- Updated CSS path -->
+<link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+<!-- TOP BAR -->
+<div class="topbar">
+    <img src="icons/menu.png" class="menu-icon" id="toggleSidebar">
+
+    <div class="logo">
+        <img src="icons/classroom.png">
+        Classroom
+    </div>
+
+    <div class="actions">
+
+        <!-- JOIN CLASS -->
+        <div class="icon-btn">
+            <img src="icons/add.png">
+            <div class="tooltip">Join class</div>
+        </div>
+
+        <!-- GOOGLE APPS -->
+        <div class="icon-btn">
+            <img src="icons/apps.png">
+            <div class="tooltip">Google Apps</div>
+        </div>
+
+        <div class="profile"></div>
+    </div>
+</div>
+
+<!-- SIDEBAR -->
+<div class="sidebar" id="sidebar">
+
+    <div class="sidebar-title">Main</div>
+    <ul>
+        <li><img class="icon" src="icons/home.png"><span>Home</span></li>
+        <li><img class="icon" src="icons/calendar.png"><span>Calendar</span></li>
+        <li><img class="icon" src="icons/todo.png"><span>To-do</span></li>
+    </ul>
+
+    <!-- ENROLLED (OPEN BY DEFAULT) -->
+    <div class="sidebar-title dropdown-toggle" id="enrolledToggle">
+        Enrolled
+        <img src="icons/arrow.png" class="dropdown-arrow open" id="enrolledArrow">
+    </div>
+
+    <ul class="dropdown-content open" id="enrolledDropdown">
+        <li><div class="class-icon">W</div><span>2025 9b-We2 6654033</span></li>
+        <li><div class="class-icon">E</div><span>2025 9ab-En2 6654033</span></li>
+        <li><div class="class-icon">H</div><span>2025 9b-Hi1 6654033</span></li>
+        <li><div class="class-icon">R</div><span>2025 9b-Re1 6654033</span></li>
+        <li><div class="class-icon">A</div><span>9b1 - Expressive Arts</span></li>
+        <li><div class="class-icon">S</div><span>2025 9ab-Sc1 6654033</span></li>
+        <li><div class="class-icon">M</div><span>9ab3 Maths Mrs Curtis</span></li>
+        <li><div class="class-icon">N</div><span>2025 9b-Nu1 - Mrs Evans</span></li>
+        <li><div class="class-icon">G</div><span>Geography 9b-Gg1</span></li>
+        <li><div class="class-icon">E</div><span>Year 9 Expressive Arts 25-26</span></li>
+        <li><div class="class-icon">P</div><span>9B PE1</span></li>
+        <li><div class="class-icon">E</div><span>2025 ETCLG-Et 6654033</span></li>
+    </ul>
+
+    <div class="sidebar-bottom">
+        <ul>
+            <li><img class="icon" src="icons/archive.png"><span>Archived classes</span></li>
+            <li><img class="icon" src="icons/settings.png"><span>Settings</span></li>
+        </ul>
+    </div>
+
+</div>
+
+<!-- MAIN CONTENT -->
+<div class="main" id="mainContent">
+    <div class="grid">
+
+        <div class="card">
+            <div class="card-header">9b1 - Expressive Arts</div>
+            <div class="card-body">
+                GCAdmin 2025 6654033
+                <div class="due">Due Friday — PSE Evaluation</div>
+            </div>
+        </div>
+
+        <div class="card">
+            <div class="card-header">2025 9ab-Sc1</div>
+            <div class="card-body">GCAdmin 2025 6654033</div>
+        </div>
+
+        <div class="card">
+            <div class="card-header">9ab3 Maths</div>
+            <div class="card-body">Mrs Curtis</div>
+        </div>
+
+        <div class="card">
+            <div class="card-header">2025 9b-Nu1</div>
+            <div class="card-body">Mrs Evans<br>GCAdmin 2025 6654033</div>
+        </div>
+
+        <div class="card">
+            <div class="card-header">Geography 9b-Gg1</div>
+            <div class="card-body">GCAdmin 2025 6654033</div>
+        </div>
+
+        <div class="card">
+            <div class="card-header">Year 9 Expressive Arts</div>
+            <div class="card-body">S Humphreys</div>
+        </div>
+
+        <div class="card">
+            <div class="card-header">9B PE1</div>
+            <div class="card-body">GCAdmin 2025 6654033</div>
+        </div>
+
+        <div class="card">
+            <div class="card-header">2025 ETCLG-Et</div>
+            <div class="card-body">GCAdmin 2025 6654033</div>
+        </div>
+
+    </div>
+</div>
+
+<!-- Updated JS path -->
+<script src="js/script.js"></script>
+</body>
+</html>
